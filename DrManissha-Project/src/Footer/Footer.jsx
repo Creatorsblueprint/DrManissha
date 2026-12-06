@@ -105,14 +105,14 @@ const Footer = () => {
 
       <div className={styles.bottomBar}>
         <p>&copy; 2026 DR. MANISSHA PANDIT. ALL RIGHTS RESERVED.</p>
-        <p>
-          DEVELOPED BY{" "}
+        <p style={{ opacity: 0.72 }}>
           <a
-            href="https://creatorsblueprint.io"
+            href="https://daydream.ae"
             target="_blank"
             rel="noopener noreferrer"
+            style={{ color: "inherit", textDecoration: "none" }}
           >
-            <strong>CREATORS BLUEPRINT</strong>
+            Built by Daydream
           </a>
         </p>
       </div>
